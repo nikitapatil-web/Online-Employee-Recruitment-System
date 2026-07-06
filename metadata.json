@@ -1,0 +1,6 @@
+{
+  "name": "Online Employee Recruitment System",
+  "description": "A comprehensive full-stack Online Employee Recruitment System featuring role-based dashboards (Admin, Recruiter, Job Seeker) and AI-powered resume screening, skill matching, and interview recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
